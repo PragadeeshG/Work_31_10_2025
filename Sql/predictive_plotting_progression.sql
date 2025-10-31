@@ -1,0 +1,15 @@
+create table if not exists predictive_plotting_progression(
+progression_form_code Integer not null,
+formula varchar(255) null,
+real_root char null,
+nth_term Integer null,
+hyper_bola_curve varchar(255) null,
+highest_exponent varchar(255) null,
+lowest_exponnet Integer null,
+mean_variable Integer null,
+result_summary varchar(255) null,
+aggragation_index Integer null,
+final_extract_location varchar(255) null,
+auto_gen_model varchar(255) null,
+evolving_model varchar(255) null,
+constraint predictive_plotting_progression_pk primary key(progression_form_code));
